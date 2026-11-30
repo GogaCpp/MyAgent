@@ -1,0 +1,22 @@
+[
+  {"id": "b1", "topic": "behavioral", "level": "junior", "question": "Расскажите о случае, когда вам пришлось быстро разобраться в незнакомой технологии."},
+  {"id": "b2", "topic": "behavioral", "level": "junior", "question": "Опишите ситуацию, когда вы допустили ошибку в коде, которая дошла до продакшена."},
+  {"id": "b3", "topic": "behavioral", "level": "middle", "question": "Расскажите о конфликте с коллегой или тимлидом и как вы его разрешили."},
+  {"id": "b4", "topic": "behavioral", "level": "middle", "question": "Приведите пример, когда вам нужно было отказаться от задачи или дедлайна и объяснить это стейкхолдерам."},
+  {"id": "b5", "topic": "behavioral", "level": "senior", "question": "Расскажите, как вы влияли на техническое решение, с которым изначально не соглашалась команда."},
+  {"id": "b6", "topic": "behavioral", "level": "senior", "question": "Опишите случай, когда вам пришлось принять непопулярное решение как лиду."},
+  {"id": "a1", "topic": "algorithms", "level": "junior", "question": "Дан массив целых чисел, найдите, есть ли в нём пара элементов с заданной суммой.", "hint": "Hash map, O(n) по времени и памяти."},
+  {"id": "a2", "topic": "algorithms", "level": "junior", "question": "Проверьте, является ли строка палиндромом без учёта регистра и пробелов.", "hint": "Two pointers с начала и конца строки."},
+  {"id": "a3", "topic": "algorithms", "level": "middle", "question": "Найдите длину самой длинной подстроки без повторяющихся символов.", "hint": "Sliding window + хеш-множество."},
+  {"id": "a4", "topic": "algorithms", "level": "middle", "question": "Дан бинарное дерево, проверьте, является ли оно сбалансированным по высоте.", "hint": "DFS с подсчётом высоты и раннним выходом."},
+  {"id": "a5", "topic": "algorithms", "level": "senior", "question": "Реализуйте LRU-кэш с операциями get/put за O(1).", "hint": "Hash map + двусвязный список."},
+  {"id": "a6", "topic": "algorithms", "level": "senior", "question": "Найдите минимальное количество монет, чтобы набрать заданную сумму (coin change).", "hint": "Динамическое программирование по сумме."},
+  {"id": "s1", "topic": "system_design", "level": "middle", "question": "Спроектируйте сервис сокращения ссылок (URL shortener)."},
+  {"id": "s2", "topic": "system_design", "level": "middle", "question": "Спроектируйте систему уведомлений, которая отправляет push/email/SMS."},
+  {"id": "s3", "topic": "system_design", "level": "senior", "question": "Спроектируйте ленту новостей социальной сети с миллионами пользователей."},
+  {"id": "s4", "topic": "system_design", "level": "senior", "question": "Спроектируйте распределённый rate limiter для публичного API."},
+  {"id": "o1", "topic": "oop_sql", "level": "junior", "question": "Объясните разницы между INNER JOIN и LEFT JOIN с примером."},
+  {"id": "o2", "topic": "oop_sql", "level": "junior", "question": "В чём разница между композицией и наследованием? Когда что выбрать?"},
+  {"id": "o3", "topic": "oop_sql", "level": "middle", "question": "Объясните уровни изоляции транзакций в SQL и проблемы, которые они решают."},
+  {"id": "o4", "topic": "oop_sql", "level": "middle", "question": "Что такое SOLID и приведите пример нарушения принципа Single Responsibility."}
+]
