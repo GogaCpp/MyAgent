@@ -1,4 +1,3 @@
-"""Точка входа: по умолчанию запускает Textual UI, --cli - текстовый фоллбек."""
 import asyncio
 import sys
 

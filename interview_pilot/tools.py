@@ -17,13 +17,6 @@ if TYPE_CHECKING:
 
 @function_tool
 def search_knowledge_base(query: str, top_k: int = 3) -> str:
-    """Найти релевантные фрагменты в базе знаний по подготовке к собеседованиям
-    (STAR, поведенческие вопросы, алгоритмы, системный дизайн, резюме/оффер).
-
-    Args:
-        query: о чём нужно найти информацию.
-        top_k: сколько фрагментов вернуть.
-    """
     results = get_knowledge_base().search(query, top_k=top_k)
     if not results:
         return "В базе знаний не нашлось релевантных фрагментов."
@@ -35,16 +28,6 @@ def search_knowledge_base(query: str, top_k: int = 3) -> str:
 
 @function_tool
 def run_candidate_code(code: str, test_code: str, timeout_sec: int = 5) -> str:
-    """Выполнить код кандидата на Python вместе с тестовым кодом в изолированном
-    подпроцессе и вернуть stdout/stderr и статус выполнения. Используется для
-    проверки решений технических/алгоритмических задач.
-
-    Args:
-        code: решение кандидата (функции/классы).
-        test_code: код, который вызывает решение и проверяет результат
-            (например через assert или print).
-        timeout_sec: таймаут выполнения в секундах.
-    """
     full_source = f"{code}\n\n{test_code}\n"
     with tempfile.TemporaryDirectory() as tmp_dir:
         script_path = Path(tmp_dir) / "candidate_solution.py"
@@ -87,19 +70,11 @@ def make_question_bank_tools(mcp_server: "MCPServerStdio") -> list:
 
     @function_tool(name_override="list_topics")
     async def list_topics() -> str:
-        """Получить список доступных тем вопросов в банке собеседований."""
         result = await mcp_server.call_tool("list_topics", {})
         return _mcp_result_to_text(result)
 
     @function_tool(name_override="get_questions")
     async def get_questions(topic: str, level: str | None = None, n: int = 1) -> str:
-        """Получить случайные вопросы из банка собеседований по теме и уровню.
-
-        Args:
-            topic: тема вопроса (behavioral, algorithms, system_design, oop_sql).
-            level: уровень junior/middle/senior, можно не указывать.
-            n: сколько вопросов вернуть.
-        """
         result = await mcp_server.call_tool(
             "get_questions", {"topic": topic, "level": level, "n": n}
         )
